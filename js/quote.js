@@ -1,5 +1,5 @@
 const PRINTER_BUILD_VOLUME = { x: 220, y: 220, z: 250 };
-const OPERATOR = { name: "Peer Printing", email: "silaspowersw2@gmail.com" };
+const OPERATOR = { name: "UCF Prints", email: "silaspowersw2@gmail.com" };
 const pricingDefaults = {
   materialRates: { PLA: 0.10, PETG: 0.13, TPU: 0.16, ABS: 0.14 },
   timeRate: 1.5,
@@ -21,8 +21,8 @@ const developerPanel = document.querySelector("#developerPanel");
 const debugOutputElement = document.querySelector("#debugOutput");
 const debugEnabled = new URLSearchParams(window.location.search).has("debug");
 const REQUEST_ID = `REQ-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
-const QUOTE_SUBJECT = "Peer Printing quote request";
-const FILE_REVIEW_SUBJECT = "Peer Printing file review";
+const QUOTE_SUBJECT = "UCF Prints quote request";
+const FILE_REVIEW_SUBJECT = "UCF Prints file review";
 let currentRequest = null;
 let quoteBody = "";
 let fileReviewBody = "";
@@ -92,7 +92,7 @@ function createRequest(input, estimate) {
 
 function buildQuoteSummary(request) {
   return [
-    "Peer Printing quote request", "",
+    "UCF Prints quote request", "",
     `Request ID: ${request.requestId}`,
     `Estimated range: ${formatRange(request.estimatedPriceRange)}`,
     `Calculated midpoint: ${formatCurrency(request.estimatedPrice)}`,
@@ -108,7 +108,7 @@ function buildQuoteSummary(request) {
 
 function buildQuoteDraft(input) {
   return [
-    "Peer Printing quote request", "",
+    "UCF Prints quote request", "",
     `Material and color: ${input.material}, ${input.color}`,
     "Slicer printer profile: Creality K1C",
     `K1C filament estimate: ${input.estimatedWeightGrams > 0 ? `${input.estimatedWeightGrams}g` : ""}`,
