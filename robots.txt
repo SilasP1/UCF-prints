@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /supplier-dashboard.html
-Disallow: /suppliers.html
 Sitemap: https://silasp1.github.io/UCF-prints/sitemap.xml
